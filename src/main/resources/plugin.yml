@@ -1,0 +1,6 @@
+main: dev.al3mid3x.hchatplus.HChatPlus
+name: HChatPlus
+version: 1.0-SNAPSHOT
+api-version: 1.21
+author: Nour Edden Albishawi (Al3mid3x)
+description: A chat filter and highlighter plugin.
